@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="fr" data-page="about">
+<head>
+  <!-- ============ 1. RÉGLAGES DE BASE ============ -->
+  <meta charset="UTF-8">
+  <!-- Indispensable pour que le site s'adapte aux téléphones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Titre (onglet + Google) et description (texte sous le titre dans Google) -->
+  <title>À propos — Mickaël Hounmenou, développeur web &amp; SEO</title>
+  <meta name="description" content="Mickaël Hounmenou, développeur web &amp; SEO formé chez SACOM Digital Agency : mon parcours, ma démarche, mes valeurs et mes compétences.">
+
+  <!-- ============ RÉFÉRENCEMENT (SEO) ============ -->
+  <!-- Adresse officielle de la page : évite que Google voie des doublons -->
+  <link rel="canonical" href="https://mickaelhounmenou.com/a-propos.html">
+
+  <!-- Aperçu quand le lien est partagé (WhatsApp, Facebook, LinkedIn…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mickaël Hounmenou">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://mickaelhounmenou.com/a-propos.html">
+  <meta property="og:title" content="À propos — Mickaël Hounmenou, développeur web &amp; SEO">
+  <meta property="og:description" content="Mickaël Hounmenou, développeur web &amp; SEO formé chez SACOM Digital Agency : mon parcours, ma démarche, mes valeurs et mes compétences.">
+  <meta property="og:image" content="https://mickaelhounmenou.com/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mickaël Hounmenou, développeur web &amp; SEO au Bénin">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Données structurées : expliquent à Google qui vous êtes et ce que vous proposez -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": "https://mickaelhounmenou.com/a-propos.html",
+        "url": "https://mickaelhounmenou.com/a-propos.html",
+        "name": "À propos — Mickaël Hounmenou, développeur web & SEO",
+        "isPartOf": {
+          "@id": "https://mickaelhounmenou.com/#website"
+        },
+        "about": {
+          "@id": "https://mickaelhounmenou.com/#mickael"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://mickaelhounmenou.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "À propos",
+            "item": "https://mickaelhounmenou.com/a-propos.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Couleur de la barre du navigateur sur mobile -->
+  <meta name="theme-color" content="#101C35">
+
+  <!-- Indique aux sites externes (YouTube…) depuis quel site vient le visiteur.
+       YouTube l'exige pour lire une vidéo intégrée (sinon : erreur 153). -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- Icône de l'onglet -->
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- ============ 2. POLICES (Jost + Source Sans 3) ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Source+Sans+3:wght@400;600&display=swap">
+
+  <!-- ============ 3. ICÔNES OFFICIELLES DES RÉSEAUX (Font Awesome, gratuit) ============ -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/fontawesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/brands.min.css">
+
+  <!-- ============ 4. NOTRE FEUILLE DE STYLE ============ -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- THÈME : appliqué AVANT l'affichage pour éviter un « flash » blanc.
+       1) choix mémorisé du visiteur, sinon 2) réglage de son appareil. -->
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+
+  <!-- Notre JavaScript ("defer" = il s'exécute une fois la page chargée).
+       i18n.js (traductions) doit être chargé AVANT main.js. -->
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+
+<body>
+  <!-- Lien caché pour les personnes qui naviguent au clavier : il apparaît avec la touche Tab -->
+  <a class="skip-link" href="#contenu" data-i18n="a11y.skip">Aller au contenu</a>
+
+  <!-- =====================================================
+       EN-TÊTE (identique sur toutes les pages)
+       ===================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Logo horizontal : monogramme MH + filet or + nom -->
+      <a class="logo" href="./" aria-label="Mickaël Hounmenou, retour à l'accueil" data-i18n-attr="aria-label:a11y.logo">
+        <svg class="logo-mark" viewBox="0 0 267 208" aria-hidden="true">
+          <polygon points="0,0 26,0 79,89 134,0 159,0 159,208 134,208 134,48 79,145 26,48 26,208 0,208" fill="currentColor"/>
+          <rect class="logo-bar" x="159" y="91" width="84" height="28"/>
+          <rect x="243" y="0" width="24" height="208" fill="currentColor"/>
+        </svg>
+        <span class="logo-divider" aria-hidden="true"></span>
+        <span class="logo-name"><span>Mickaël</span><strong>Hounmenou</strong></span>
+      </a>
+
+      <!-- Menu principal (ordinateur) -->
+      <nav class="main-nav" aria-label="Menu principal" data-i18n-attr="aria-label:a11y.mainNav">
+        <ul>
+          <!-- indique la page où l'on se trouve : à déplacer sur chaque page -->
+          <li><a href="./" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="a-propos.html" aria-current="page" data-i18n="nav.about">À propos</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="realisations.html" data-i18n="nav.work">Réalisations</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Boutons d'action -->
+      <div class="header-actions">
+        <!-- Langue : fonctionnera à l'étape 3 -->
+        <div class="lang-switch" role="group" aria-label="Choisir la langue" data-i18n-attr="aria-label:a11y.lang">
+          <button type="button" class="lang-btn is-active" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <!-- Thème clair / sombre : fonctionnera à l'étape 3 -->
+        <button type="button" class="icon-btn theme-toggle" aria-label="Passer en mode sombre">
+          <!-- Lune (affichée en mode clair) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <!-- Soleil (affiché en mode sombre) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8z M12 2v2 M12 20v2 M4.9 4.9l1.4 1.4 M17.7 17.7l1.4 1.4 M2 12h2 M20 12h2 M4.9 19.1l1.4-1.4 M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+
+        <a class="btn btn-gold header-cta" href="contact.html" data-i18n="cta.main">Discutons de votre projet</a>
+
+        <!-- Bouton du menu mobile (visible uniquement sur petit écran) -->
+        <button type="button" class="icon-btn burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="icon-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16 M4 12h16 M4 17h16"/></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12 M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile (caché par défaut, ouvert par le bouton burger) -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Menu mobile" data-i18n-attr="aria-label:a11y.mobileNav">
+        <ul>
+          <li><a href="./" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="a-propos.html" aria-current="page" data-i18n="nav.about">À propos</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="realisations.html" data-i18n="nav.work">Réalisations</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu-tools">
+        <button type="button" class="lang-btn is-active" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="theme-toggle theme-toggle-text">Mode sombre</button>
+      </div>
+      <a class="btn btn-gold btn-block" href="contact.html" data-i18n="cta.main">Discutons de votre projet</a>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- =====================================================
+         1. INTRODUCTION
+         ===================================================== -->
+    <section class="page-hero">
+      <div class="container about-hero">
+        <div class="about-photo">
+          <div class="about-frame" aria-hidden="true"></div>
+          <div class="about-photo-inner">
+            <img src="assets/img/mickael-hounmenou-bras-croises.webp" alt="Mickaël Hounmenou, développeur web et SEO" data-i18n-attr="alt:about.alt" width="900" height="921" fetchpriority="high">
+          </div>
+        </div>
+        <div class="about-intro">
+          <p class="eyebrow" data-i18n="about.eyebrow">À propos</p>
+          <h1 data-i18n="about.title">Mickaël Hounmenou, développeur web &amp; SEO</h1>
+          <p class="lead" data-i18n="about.p1">Je suis Mickaël Hounmenou, étudiant en droit et titulaire d’une licence en Droit privé de l’Université d’Abomey-Calavi.</p>
+          <p class="text-muted" data-i18n="about.p2">Passionné par le numérique et les nouvelles technologies, je m’intéresse particulièrement à la conception de solutions digitales qui répondent aux besoins des entreprises et des professionnels.</p>
+          <ul class="about-stats">
+            <li><strong>4</strong><span data-i18n="about.stat1">projets livrés en première année</span></li>
+            <li><strong>2</strong><span data-i18n="about.stat2">plateformes en cours de développement</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         2. PARCOURS + DÉMARCHE
+         ===================================================== -->
+    <section class="section section-alt reveal">
+      <div class="container split">
+        <div>
+          <p class="eyebrow" data-i18n="about.journey.eyebrow">Mon parcours</p>
+          <h2 data-i18n="about.journey.title">Du droit au développement web</h2>
+        </div>
+        <div class="journey">
+          <div class="journey-item">
+            <span class="journey-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z M6 11v5c3 2 9 2 12 0v-5 M22 9v6"/></svg></span>
+            <div>
+              <h3 data-i18n="about.j1.title">Formation en droit</h3>
+              <p class="text-muted" data-i18n="about.j1.text">Licence en Droit privé, Université d’Abomey-Calavi. Une formation qui m’a appris la rigueur, la clarté et l’écoute.</p>
+            </div>
+          </div>
+          <div class="journey-item">
+            <span class="journey-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11a4 4 0 1 0 0-8a4 4 0 1 0 0 8z M2 21v-1a6 6 0 0 1 12 0v1 M16 3.5a4 4 0 0 1 0 7.5 M22 21v-1a6 6 0 0 0-4-5.6"/></svg></span>
+            <div>
+              <h3 data-i18n="about.j2.title">Formation et collaboration chez SACOM Digital Agency</h3>
+              <p class="text-muted" data-i18n="about.j2.text">Formé au développement web auprès de SACOM Digital Agency, où je collabore également, j’ai développé des compétences en conception de sites web, en développement et en référencement naturel (SEO).</p>
+            </div>
+          </div>
+          <div class="journey-item">
+            <span class="journey-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5 M16 7l5 5-5 5 M14 4l-4 16"/></svg></span>
+            <div>
+              <h3 data-i18n="about.j3.title">Premiers projets clients</h3>
+              <p class="text-muted" data-i18n="about.j3.text">Bien que je sois au début de mon parcours professionnel dans ce domaine, j’ai déjà participé à plusieurs projets concrets : quatre menés à bien au cours de ma première année, d’autres en cours de développement.</p>
+              <a class="link-arrow mt-12" href="realisations.html" data-i18n="work.all">Toutes les réalisations →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         3. VALEURS
+         ===================================================== -->
+    <section class="section reveal">
+      <div class="container split">
+        <div class="values-intro">
+          <p class="eyebrow" data-i18n="about.values.eyebrow">Mes valeurs</p>
+          <h2 data-i18n="about.values.title">Ce qui guide ma façon de travailler</h2>
+          <blockquote class="quote">
+            <p data-i18n="about.quote">« Concevoir des solutions web utiles, accessibles et performantes, qui permettent aux entreprises et aux entrepreneurs de renforcer leur présence en ligne et de développer leur activité. »</p>
+            <footer>— Mickaël</footer>
+          </blockquote>
+        </div>
+        <div class="values">
+          <div class="value">
+            <h3 data-i18n="about.v1.title">Je vous parle clairement.</h3>
+            <p class="text-muted" data-i18n="about.v1.text">Pas de jargon, des devis détaillés et des délais que je tiens. Vous savez toujours où en est votre projet.</p>
+          </div>
+          <div class="value">
+            <h3 data-i18n="about.v2.title">Je soigne aussi ce qui ne se voit pas.</h3>
+            <p class="text-muted" data-i18n="about.v2.text">Un code propre, des pages rapides, un site testé sur de vrais téléphones avant sa mise en ligne.</p>
+          </div>
+          <div class="value">
+            <h3 data-i18n="about.v3.title">Je pars de votre activité.</h3>
+            <p class="text-muted" data-i18n="about.v3.text">Avant de parler design, je cherche à comprendre vos clients et ce qui les pousse à vous choisir.</p>
+          </div>
+          <div class="value">
+            <h3 data-i18n="about.v4.title">Je mesure mon travail à vos résultats.</h3>
+            <p class="text-muted" data-i18n="about.v4.text">Un beau site qui n’apporte aucun contact n’a pas rempli sa mission.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         4. COMPÉTENCES TECHNIQUES
+         ===================================================== -->
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="about.skills.eyebrow">Compétences</p>
+            <h2 data-i18n="about.skills.title">Compétences techniques</h2>
+          </div>
+        </div>
+        <div class="grid grid-4">
+          <article class="card skill-card">
+            <p class="tag" data-i18n="about.sk1.area">Front-end</p>
+            <div class="skill-logos">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML" width="36" height="36" loading="lazy">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS" width="36" height="36" loading="lazy">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" width="36" height="36" loading="lazy">
+            </div>
+            <h3>HTML · CSS · JavaScript</h3>
+            <p class="text-muted" data-i18n="about.sk1.text">Des pages structurées, adaptées à tous les écrans et interactives.</p>
+          </article>
+          <article class="card skill-card">
+            <p class="tag" data-i18n="about.sk2.area">Back-end</p>
+            <div class="skill-logos"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg" alt="PHP" width="36" height="36" loading="lazy"></div>
+            <h3>PHP</h3>
+            <p class="text-muted" data-i18n="about.sk2.text">Formulaires, espaces membres et plateformes sur mesure.</p>
+          </article>
+          <article class="card skill-card">
+            <p class="tag" data-i18n="about.sk3.area">Conception web</p>
+            <div class="skill-logos"><img class="invert-dark" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/wordpress/wordpress-plain.svg" alt="WordPress" width="36" height="36" loading="lazy"><span class="tool-svg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M16.5 13v7 M13 16.5h7"/></svg></span></div>
+            <h3>WordPress · No-code</h3>
+            <p class="text-muted" data-i18n="about.sk3.text">Des sites que vous pouvez mettre à jour vous-même.</p>
+          </article>
+          <article class="card skill-card">
+            <p class="tag" data-i18n="about.sk4.area">Référencement</p>
+            <div class="skill-logos"><span class="tool-svg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14a7 7 0 1 0 0-14z M20 20l-4-4"/></svg></span></div>
+            <h3 data-i18n="about.sk4.title">SEO technique et on-page</h3>
+            <p class="text-muted" data-i18n="about.sk4.text">Structure, balises, vitesse et contenus pensés pour Google.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         5. COMPÉTENCES COMPLÉMENTAIRES (pas d'appel à l'action sur cette page)
+         ===================================================== -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="about.extra.eyebrow">En plus du web</p>
+            <h2 data-i18n="about.extra.title">Compétences complémentaires</h2>
+            <p class="text-muted mt-12" data-i18n="about.extra.text">Un site a besoin de contenus qui donnent envie. Je crée aussi les supports qui le font vivre.</p>
+          </div>
+        </div>
+        <div class="grid grid-2">
+          <article class="card extra-card">
+            <span class="extra-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M10 9v6l5-3z"/></svg></span>
+            <div>
+              <h3 data-i18n="about.extra1.title">Motion design</h3>
+              <p class="text-muted" data-i18n="about.extra1.text">Vidéos courtes pour présenter votre site, votre activité, vos produits ou vos promotions sur les réseaux sociaux.</p>
+            </div>
+          </article>
+          <article class="card extra-card">
+            <span class="extra-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3z M3 16l5-5 4 4 3-3 6 6 M15 7a1.5 1.5 0 1 0 0 3a1.5 1.5 0 1 0 0-3z"/></svg></span>
+            <div>
+              <h3 data-i18n="about.extra2.title">Visuels publicitaires</h3>
+              <p class="text-muted" data-i18n="about.extra2.text">Affiches et visuels qui parlent directement des problèmes de votre cible, pour des campagnes qui se remarquent.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Colonne 1 : logo + phrase -->
+        <div class="footer-brand">
+          <a class="logo logo-light" href="./" aria-label="Mickaël Hounmenou, accueil" data-i18n-attr="aria-label:a11y.logoFooter">
+            <svg class="logo-mark" viewBox="0 0 267 208" aria-hidden="true">
+              <polygon points="0,0 26,0 79,89 134,0 159,0 159,208 134,208 134,48 79,145 26,48 26,208 0,208" fill="currentColor"/>
+              <rect class="logo-bar" x="159" y="91" width="84" height="28"/>
+              <rect x="243" y="0" width="24" height="208" fill="currentColor"/>
+            </svg>
+            <span class="logo-name logo-name-inline">Mickaël Hounmenou</span>
+          </a>
+          <p data-i18n="footer.tagline">Sites web sur mesure, performants et optimisés pour Google, pour les PME, entrepreneurs et freelances.</p>
+        </div>
+
+        <!-- Colonne 2 : pages, sur deux colonnes (3 + 2) -->
+        <div>
+          <p class="footer-title">Pages</p>
+          <nav aria-label="Pied de page" data-i18n-attr="aria-label:a11y.footerNav">
+            <ul class="footer-links">
+              <li><a href="./" data-i18n="nav.home">Accueil</a></li>
+              <li><a href="a-propos.html" data-i18n="nav.about">À propos</a></li>
+              <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+              <li><a href="realisations.html" data-i18n="nav.work">Réalisations</a></li>
+              <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <!-- Colonne 3 : contact + réseaux -->
+        <div>
+          <p class="footer-title">Contact</p>
+          <ul class="footer-contact">
+            <li><a href="tel:+2290152031878">+229 01 52 03 18 78</a></li>
+            <li><a href="mailto:mickaelhounmenoudev@gmail.com">mickaelhounmenoudev@gmail.com</a></li>
+          </ul>
+          <div class="socials">
+            <a class="social" href="https://wa.me/2290152031878" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            </a>
+            <a class="social" href="https://www.facebook.com/profile.php?id=61595408524049" target="_blank" rel="noopener" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a class="social" href="https://www.linkedin.com/in/micka%C3%ABl-hounmenou-a04248446/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <p class="footer-bottom">© <span id="year">2026</span> Mickaël Hounmenou. <span data-i18n="footer.rights">Tous droits réservés.</span></p>
+    </div>
+  </footer>
+
+  <!-- Bouton WhatsApp flottant (visible sur mobile uniquement) -->
+  <a class="whatsapp-float" href="https://wa.me/2290152031878" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp" data-i18n-attr="aria-label:a11y.whatsapp">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+  </a>
+</body>
+</html>

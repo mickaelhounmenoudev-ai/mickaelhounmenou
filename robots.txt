@@ -1,0 +1,6 @@
+# Autorise tous les moteurs de recherche à visiter le site
+User-agent: *
+Allow: /
+
+# Plan du site (liste des pages à indexer)
+Sitemap: https://mickaelhounmenou.com/sitemap.xml
